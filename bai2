@@ -1,0 +1,7 @@
+Về mặt toán học room_name lúc này là một giá trị không xác định non-deterministic Strict Mode cấm điều này để tránh việc hiển thị dữ liệu sai lệch hoặc ngẫu nhiên
+
+SELECT 
+    hotel_id, 
+    MIN(price_per_night) AS min_price
+FROM Rooms
+GROUP BY hotel_id;
